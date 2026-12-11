@@ -47,7 +47,7 @@
                     style="?android:listSeparatorTextViewStyle"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Название" />
+                    android:text="Title" />
 
                 <EditText
                     android:id="@+id/crime_title"
@@ -63,7 +63,7 @@
             style="?android:listSeparatorTextViewStyle"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Детали" />
+            android:text="Details" />
 
         <androidx.appcompat.widget.AppCompatButton
             android:id="@+id/crime_date"
@@ -74,13 +74,13 @@
             android:id="@+id/crime_solved"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Раскрыто" />
+            android:text="Solved" />
 
         <TextView
             style="?android:listSeparatorTextViewStyle"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Категория" />
+            android:text="Category" />
 
         <Spinner
             android:id="@+id/crime_category"
@@ -92,25 +92,25 @@
             android:id="@+id/crime_suspect"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Выбрать подозреваемого" />
+            android:text="Choose suspect" />
 
         <androidx.appcompat.widget.AppCompatButton
             android:id="@+id/crime_call"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Позвонить" />
+            android:text="Make a call" />
 
         <androidx.appcompat.widget.AppCompatButton
             android:id="@+id/crime_report"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Отправить отчет" />
+            android:text="Send report" />
 
         <androidx.appcompat.widget.AppCompatButton
             android:id="@+id/crime_show_info"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Сохранить и перейти к истории" />
+            android:text="Save and view history" />
 
     </LinearLayout>
 </ScrollView>
