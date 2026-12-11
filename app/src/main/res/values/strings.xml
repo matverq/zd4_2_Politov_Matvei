@@ -1,0 +1,20 @@
+<resources>
+    <string name="crime_title_label">Название</string>
+    <string name="crime_title_hint">Введите название</string>
+    <string name="crime_details_label">Детали</string>
+    <string name="crime_solved_label">Раскрыто</string>
+    <string name="crime_category_label">Категория</string>
+
+    <string name="crime_suspect_text">Выбрать подозреваемого</string>
+    <string name="crime_call_text">Позвонить</string>
+    <string name="crime_report_text">Отправить отчет</string>
+    <string name="crime_show_info_text">Сохранить и перейти к истории</string>
+
+    <string name="new_crime_text">Новое преступление</string>
+
+    <string-array name="crime_categories">
+        <item>Административные (А-И / A-I)</item>
+        <item>Уголовные (К-С / J-R)</item>
+        <item>Дисциплинарные (Т-Я / S-Z)</item>
+    </string-array>
+</resources>
