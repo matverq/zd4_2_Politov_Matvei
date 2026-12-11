@@ -36,9 +36,9 @@ class CrimeFragment : Fragment() {
     private lateinit var imgPhoto: ImageView
 
     private val categoryList = arrayOf(
-        "Административные (А-И / A-I)",
-        "Уголовные (К-С / J-R)",
-        "Дисциплинарные (Т-Я / S-Z)"
+        "Administrative (А-И / A-I)",
+        "Criminal (К-С / J-R)",
+        "Disciplinary (Т-Я / S-Z)"
     )
 
     private val pickContactLauncher = registerForActivityResult(ActivityResultContracts.PickContact()) { uri ->
